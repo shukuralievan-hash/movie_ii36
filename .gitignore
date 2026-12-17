@@ -1,2 +1,4 @@
 .env
 .venv
+mysite/media/movie_video/
+mysite/media/
