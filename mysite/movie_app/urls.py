@@ -32,7 +32,7 @@ urlpatterns = [
     path('movies/<int:pk>/', MovieDetailAPIView.as_view(), name='movie-detail'),
     path('history/', HistoryAPIView.as_view(), name='history-list'),
     path('comment/create/', ReviewCreateAPIView.as_view(), name='comment-create'),
-    path('favorite/', FavoriteViewSet.as_view(), name='favorite_detail'),
+    path('favorite/',FavoriteViewSet.as_view({'get': 'retrieve'}),name='favorite_detail'),
     path('favorite_movie/', FavoriteMovieViewSet.as_view({'get': 'list', 'post': 'create'})),
     path('favorite_movie/<int:pk>/', FavoriteMovieViewSet.as_view({'delete': 'destroy'})),
 ]
